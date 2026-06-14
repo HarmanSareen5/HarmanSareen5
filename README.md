@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Harman Pal Singh
 
-<!--
-**HarmanSareen5/HarmanSareen5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science Engineering student passionate about Data Analytics, Business Intelligence, and Data Science.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- SQL
+- Pandas
+- NumPy
+- Power BI
+- Excel
+- Matplotlib
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Instagram Performance Analytics Dashboard
+- Sea Level Predictor
+- Page View Time Series Visualizer
+- Medical Data Visualizer
+- Demographic Data Analyzer
+- Mean Variance Calculator
+
+## Connect
+LinkedIn: linkedin.com/in/harmansareen
+Email: harmansareendxb@gmail.com
