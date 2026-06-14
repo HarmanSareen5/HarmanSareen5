@@ -20,5 +20,5 @@ B.Tech Computer Science Engineering student passionate about Data Analytics, Bus
 - Mean Variance Calculator
 
 ## Connect
-LinkedIn: linkedin.com/in/harmansareen
+LinkedIn: https://www.linkedin.com/in/harmansareen
 Email: harmansareendxb@gmail.com
